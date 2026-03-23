@@ -1,4 +1,3 @@
-# finance-tracker-application-Tabassum
 
 # Finance Tracker Application
 
